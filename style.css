@@ -1,0 +1,112 @@
+.caixa{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(249, 245, 245);
+    background-color: green;
+    
+    
+
+  
+    
+
+}
+
+body{
+    max-width: 1280px;
+    margin: auto;
+
+}
+
+.links{
+   color: rgb(245, 245, 245);
+   text-align: center;
+   border: 2px solid rgb(249, 246, 246);
+   border-radius: 25px;
+   width: 300px;
+   margin: auto;
+   
+   
+
+
+}
+
+.links a{
+    color: white;
+
+
+
+}
+
+
+.caixamãe1{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.caixamãe2{
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+}
+
+  
+.card{
+    text-align: center;
+    font-family: 'Courier New', Courier;
+    background-color: green;
+    width: 310px;
+    height: 630px;
+    border-radius: 25px;
+    border: solid greenyellow;
+    margin: 30px;
+}
+
+.card:hover{
+   border: solid rgb(255, 255, 0);
+    background-color: rgba(255, 255, 0, 0.75);
+}
+ 
+.card{
+    text-align: center;
+    font-family: 'Courier New', Courier;
+    background-color: green;
+    width: 310px;
+    border-radius: 25px;
+    border: solid greenyellow;
+    
+
+}
+
+
+
+
+
+img{
+    width: 310px;
+    height: 400px;
+    
+}
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
