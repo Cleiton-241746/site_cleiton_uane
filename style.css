@@ -2,13 +2,6 @@
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
     color: blue
-    background-color: green;
-    
-    
-
-  
-    
-
 }
 
 body{
@@ -18,17 +11,16 @@ body{
 }
 
 .links{
-   color: rgb(245, 245, 245);
-   text-align: center;
-   border: 2px solid rgb(249, 246, 246);
-   border-radius: 25px;
-   width: 300px;
-   margin: auto;
-   
-   
-
-
+  
+    color: red;
+    text-align: center;
+    border: 2px solid rgb(249, 246, 246);
+    border-radius: 25px;
+    width: 300px;
+    margin: auto;
 }
+   
+
 
 .links a{
     color: white;
