@@ -38,7 +38,9 @@ footer {
     padding: 8px 15px;
     text-decoration: none;
     display: block;
+    width: fit-content;
     margin: 20px auto;
+   
 }
 
 
