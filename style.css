@@ -37,8 +37,8 @@ footer {
     border-radius: 12px;
     padding: 8px 15px;
     text-decoration: none;
-    display: inline-block;
-    text-align: center;
+    display: block;
+    margin: 20px auto;
 }
 
 
