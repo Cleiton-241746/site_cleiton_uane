@@ -26,13 +26,17 @@ footer {
     text-align: center;
     padding: 15px;
     width: 100%;
-    
-  
 }
 
-
-
-
+.botao-voltar {
+    color: white;
+    background-color: green;
+    border: 1px solid limegreen;
+    border-radius: 12px;
+    padding: 8px 15px;
+    text-decoration: none;
+    display: inline-block;
+}
 
 
 
