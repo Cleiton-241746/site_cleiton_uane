@@ -47,6 +47,11 @@ h1 {
     text-align: center;
 }
 
+body {
+    background-color: rgb(10, 24, 107);
+    color: white;
+}
+
 
 
 }
