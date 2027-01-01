@@ -10,6 +10,22 @@ body{
     font-family: Arial, Helvetica, sans-serif;
 
 
+
+
+.imagem-filme {
+    width: 230px;
+    height: 330px;
+    border: 2px solid limegreen;
+    border-radius: 15px;
+    
+}
+
+
+
+
+
+
+
 }
 
 .links{
@@ -57,6 +73,7 @@ body{
     border-radius: 25px;
     border: solid greenyellow;
     margin: 30px;
+    
 }
 
 .card:hover{
