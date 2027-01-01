@@ -17,6 +17,7 @@ body{
     height: 330px;
     border: 2px solid limegreen;
     border-radius: 15px;
+    text-align: center;
     
 }
 
@@ -36,6 +37,7 @@ footer {
     padding: 8px 15px;
     text-decoration: none;
     display: inline-block;
+    text-align: center;
 }
 
 
